@@ -1,33 +1,25 @@
-Reduces values to a single value.
-[:package:](https://www.npmjs.com/package/@extra-entries/reduce)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/reduce)
-[:vhs:](https://asciinema.org/a/340384)
-[:moon:](https://www.npmjs.com/package/@extra-entries/reduce.min)
-[:scroll:](https://unpkg.com/@extra-entries/reduce/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Reduce values of ientries to a single value.
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 <br>
 
 ```javascript
-entries.reduce(x, fr, [acc]);
-// x:   entries
+function reduce(x, fr, acc?)
+// x:   ientries
 // fr:  reduce function (acc, v, k, x)
 // acc: initial value
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
-entries.reduce(x, (acc, v) => acc+v);
-// 10
+ientries.reduce(x, (acc, v) => acc+v);
+// → 10
 
-entries.reduce(x, (acc, v) => acc+v, 100);
-// 110
+ientries.reduce(x, (acc, v) => acc+v, 100);
+// → 110
 ```
 
 <br>
@@ -41,9 +33,10 @@ entries.reduce(x, (acc, v) => acc+v, 100);
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 - [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
 
-[map]: https://github.com/nodef/extra-entries/wiki/map
-[reduce]: https://github.com/nodef/extra-entries/wiki/reduce
-[filter]: https://github.com/nodef/extra-entries/wiki/filter
-[filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
-[reject]: https://github.com/nodef/extra-entries/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
+
+[map]: https://github.com/nodef/extra-ientries/wiki/map
+[reduce]: https://github.com/nodef/extra-ientries/wiki/reduce
+[filter]: https://github.com/nodef/extra-ientries/wiki/filter
+[filterAt]: https://github.com/nodef/extra-ientries/wiki/filterAt
+[reject]: https://github.com/nodef/extra-ientries/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-ientries/wiki/rejectAt

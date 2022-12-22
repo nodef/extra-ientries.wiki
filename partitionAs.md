@@ -1,40 +1,32 @@
-Segregates values by similarity.
-[:package:](https://www.npmjs.com/package/@extra-entries/partition-as)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/partition-as)
-[:vhs:](https://asciinema.org/a/340382)
-[:moon:](https://www.npmjs.com/package/@extra-entries/partition-as.min)
-[:scroll:](https://unpkg.com/@extra-entries/partition-as/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Segregate ientries by similarity.
 
 > Alternatives: [partition], [partitionAs].
 
 <br>
 
 ```javascript
-entries.partitionAs(x, fm);
-// x:  entries
+function partitionAs(x, fm)
+// x:  ientries
 // fm: map function (v, k, x)
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
-entries.partitionAs(x, v => v % 2 == 0);
-// Map(2) {
-//   false => Map(2) { "a" => 1, "c" => 3 },
-//   true => Map(2) { "b" => 2, "d" => 4 }
-// }
+ientries.partitionAs(x, v => v % 2 == 0);
+// → Map(2) {
+// →   false => Map(2) { "a" => 1, "c" => 3 },
+// →   true => Map(2) { "b" => 2, "d" => 4 }
+// → }
 
 var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
-entries.partitionAs(x, v => v % 3);
-// Map(3) {
-//   1 => Map(2) { "a" => 1, "d" => 4 },
-//   2 => Map(2) { "b" => 2, "e" => 5 },
-//   0 => Map(1) { "c" => 3 }
-// }
+ientries.partitionAs(x, v => v % 3);
+// → Map(3) {
+// →   1 => Map(2) { "a" => 1, "d" => 4 },
+// →   2 => Map(2) { "b" => 2, "e" => 5 },
+// →   0 => Map(1) { "c" => 3 }
+// → }
 ```
 
 <br>
@@ -45,5 +37,6 @@ entries.partitionAs(x, v => v % 3);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[partition]: https://github.com/nodef/extra-entries/wiki/partition
-[partitionAs]: https://github.com/nodef/extra-entries/wiki/partitionAs
+
+[partition]: https://github.com/nodef/extra-ientries/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-ientries/wiki/partitionAs

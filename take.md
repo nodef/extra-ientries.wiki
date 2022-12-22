@@ -1,32 +1,24 @@
-Keeps first n entries only.
-[:package:](https://www.npmjs.com/package/@extra-entries/take)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/take)
-[:vhs:](https://asciinema.org/a/340403)
-[:moon:](https://www.npmjs.com/package/@extra-entries/take.min)
-[:scroll:](https://unpkg.com/@extra-entries/take/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Keep first n values only.
 
 > Similar: [take], [drop].
 
 <br>
 
 ```javascript
-entries.take(x, [n]);
-// x: entries
-// n: number of entries (1)
+function take(x, n?)
+// x: an iterable
+// n: number of values [1]
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
-[...entries.take(x, 2)];
-// [ [ "a", 1 ], [ "b", 2 ] ]
+[...ientries.take(x, 2)];
+// → [ [ "a", 1 ], [ "b", 2 ] ]
 
-[...entries.take(x, 3)];
-// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ] ]
+[...ientries.take(x, 3)];
+// → [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ] ]
 ```
 
 <br>
@@ -40,5 +32,6 @@ var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
 - [_.take: lodash](https://lodash.com/docs/4.17.15#take)
 - [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
 
-[take]: https://github.com/nodef/extra-entries/wiki/take
-[drop]: https://github.com/nodef/extra-entries/wiki/drop
+
+[take]: https://github.com/nodef/extra-ientries/wiki/take
+[drop]: https://github.com/nodef/extra-ientries/wiki/drop

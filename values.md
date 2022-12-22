@@ -1,28 +1,20 @@
-Lists all values.
-[:package:](https://www.npmjs.com/package/@extra-entries/values)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/values)
-[:vhs:](https://asciinema.org/a/340407)
-[:moon:](https://www.npmjs.com/package/@extra-entries/values.min)
-[:scroll:](https://unpkg.com/@extra-entries/values/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+List all values.
 
-> Similar: [value], [values], [isValue].
+> Similar: [randomValue], [values], [hasValue].
 
 <br>
 
 ```javascript
-entries.values(x);
-// x: entries
+function values(x)
+// x: ientries
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", 3]];
-[...entries.values(x)];
-// [ 1, 2, 3 ]
+[...ientries.values(x)];
+// → [ 1, 2, 3 ]
 ```
 
 <br>
@@ -33,6 +25,7 @@ var x = [["a", 1], ["b", 2], ["c", 3]];
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 
-[value]: https://github.com/nodef/extra-entries/wiki/value
-[values]: https://github.com/nodef/extra-entries/wiki/values
-[isValue]: https://github.com/nodef/extra-entries/wiki/isValue
+
+[randomValue]: https://github.com/nodef/extra-ientries/wiki/randomValue
+[values]: https://github.com/nodef/extra-ientries/wiki/values
+[hasValue]: https://github.com/nodef/extra-ientries/wiki/hasValue

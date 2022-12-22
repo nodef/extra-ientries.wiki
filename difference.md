@@ -1,34 +1,26 @@
-Gives entries not present in another.
-[:package:](https://www.npmjs.com/package/@extra-entries/difference)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/difference)
-[:vhs:](https://asciinema.org/a/340347)
-[:moon:](https://www.npmjs.com/package/@extra-entries/difference.min)
-[:scroll:](https://unpkg.com/@extra-entries/difference/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Obtain ientries not present in another ientries.
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 <br>
 
 ```javascript
-entries.difference(x, y);
-// x: entries
-// y: another entries
+function difference(x, y)
+// x: ientries
+// y: another ientries
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
 var y = [["b", 2], ["d", 4]];
-[...entries.difference(x, y)];
-// [ [ "a", 1 ], [ "c", 3 ], [ "e", 5 ] ]
+[...ientries.difference(x, y)];
+// → [ [ "a", 1 ], [ "c", 3 ], [ "e", 5 ] ]
 
 var y = [["b", -2], ["d", -4]];
-[...entries.difference(x, y)];
-// [ [ "a", 1 ], [ "c", 3 ], [ "e", 5 ] ]
+[...ientries.difference(x, y)];
+// → [ [ "a", 1 ], [ "c", 3 ], [ "e", 5 ] ]
 ```
 
 <br>
@@ -45,8 +37,9 @@ var y = [["b", -2], ["d", -4]];
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
-[difference]: https://github.com/nodef/extra-entries/wiki/difference
-[union]: https://github.com/nodef/extra-entries/wiki/union
-[intersection]: https://github.com/nodef/extra-entries/wiki/intersection
-[symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
-[isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint
+
+[difference]: https://github.com/nodef/extra-ientries/wiki/difference
+[union]: https://github.com/nodef/extra-ientries/wiki/union
+[intersection]: https://github.com/nodef/extra-ientries/wiki/intersection
+[symmetricDifference]: https://github.com/nodef/extra-ientries/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-ientries/wiki/isDisjoint

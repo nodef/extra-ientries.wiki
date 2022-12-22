@@ -1,32 +1,24 @@
-Checks if any value satisfies a test.
-[:package:](https://www.npmjs.com/package/@extra-entries/some)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/some)
-[:vhs:](https://asciinema.org/a/340397)
-[:moon:](https://www.npmjs.com/package/@extra-entries/some.min)
-[:scroll:](https://unpkg.com/@extra-entries/some/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Check if any value satisfies a test.
 
 > Similar: [some], [every].
 
 <br>
 
 ```javascript
-entries.some(x, ft);
-// x:  entries
+function some(x, ft)
+// x:  ientries
 // ft: test function (v, k, x)
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", -3], ["d", -4]];
-entries.some(x, v => v > 10);
-// false
+ientries.some(x, v => v > 10);
+// → false
 
-entries.some(x, v => v < 0);
-// true
+ientries.some(x, v => v < 0);
+// → true
 ```
 
 <br>
@@ -39,5 +31,6 @@ entries.some(x, v => v < 0);
 - [any: Python](https://docs.python.org/3/library/functions.html#any)
 - [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
 
-[some]: https://github.com/nodef/extra-entries/wiki/some
-[every]: https://github.com/nodef/extra-entries/wiki/every
+
+[some]: https://github.com/nodef/extra-ientries/wiki/some
+[every]: https://github.com/nodef/extra-ientries/wiki/every

@@ -1,31 +1,23 @@
-Joins entries together.
-[:package:](https://www.npmjs.com/package/@extra-entries/join)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/join)
-[:vhs:](https://asciinema.org/a/340374)
-[:moon:](https://www.npmjs.com/package/@extra-entries/join.min)
-[:scroll:](https://unpkg.com/@extra-entries/join/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Join ientries together into a string.
 
 <br>
 
 ```javascript
-entries.join(x, [sep], [asc]);
-// x:   entries
-// sep: separator (,)
-// asc: associator (=)
+function join(x, sep, asc)
+// x:   ientries
+// sep: separator [,]
+// asc: associator [=]
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", 3]];
-entries.join(x);
-// "a=1,b=2,c=3"
+ientries.join(x);
+// → "a=1,b=2,c=3"
 
-entries.join(x, ", ", " => ");
-// "a => 1, b => 2, c => 3"
+ientries.join(x, ", ", " => ");
+// → "a => 1, b => 2, c => 3"
 ```
 
 <br>

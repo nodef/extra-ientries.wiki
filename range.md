@@ -1,37 +1,29 @@
-Finds smallest and largest entries.
-[:package:](https://www.npmjs.com/package/@extra-entries/range)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/range)
-[:vhs:](https://asciinema.org/a/340383)
-[:moon:](https://www.npmjs.com/package/@extra-entries/range.min)
-[:scroll:](https://unpkg.com/@extra-entries/range/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Find smallest and largest values.
 
+> Similar: [range], [rangeEntries].<br>
 > Similar: [min], [max], [range].
 
 <br>
 
 ```javascript
-entries.range(x, [fc], [fm]);
-// x:  entries
+function range(x, fc, fm)
+// x:  ientries
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
-// → [smallest, largest]
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", -3], ["d", -4]];
-entries.range(x);
-// [ [ "d", -4 ], [ "b", 2 ] ]
+ientries.range(x);
+// → [ -4, 2 ]
 
-entries.range(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ [ "a", 1 ], [ "d", -4 ] ]
+ientries.range(x, (a, b) => Math.abs(a) - Math.abs(b));
+// → [ 1, -4 ]
 
-entries.range(x, null, v => Math.abs(v));
-// [ [ "a", 1 ], [ "d", -4 ] ]
+ientries.range(x, null, v => Math.abs(v));
+// → [ 1, -4 ]
 ```
 
 <br>
@@ -42,6 +34,8 @@ entries.range(x, null, v => Math.abs(v));
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
-[min]: https://github.com/nodef/extra-entries/wiki/min
-[max]: https://github.com/nodef/extra-entries/wiki/max
-[range]: https://github.com/nodef/extra-entries/wiki/range
+
+[min]: https://github.com/nodef/extra-ientries/wiki/min
+[max]: https://github.com/nodef/extra-ientries/wiki/max
+[range]: https://github.com/nodef/extra-ientries/wiki/range
+[rangeEntries]: https://github.com/nodef/extra-ientries/wiki/rangeEntries

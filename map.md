@@ -1,29 +1,21 @@
-Updates values based on map function.
-[:package:](https://www.npmjs.com/package/@extra-entries/map)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/map)
-[:vhs:](https://asciinema.org/a/340378)
-[:moon:](https://www.npmjs.com/package/@extra-entries/map.min)
-[:scroll:](https://unpkg.com/@extra-entries/map/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Transform values of ientries.
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 <br>
 
 ```javascript
-entries.map(x, fm);
-// x:  entries
+function map(x, fm)
+// x:  ientries
 // fm: map function (v, k, x)
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
-[...entries.map(x, v => v * 2)];
-// [ [ "a", 2 ], [ "b", 4 ], [ "c", 6 ], [ "d", 8 ] ]
+[...ientries.map(x, v => v * 2)];
+// → [ [ "a", 2 ], [ "b", 4 ], [ "c", 6 ], [ "d", 8 ] ]
 ```
 
 <br>
@@ -38,9 +30,10 @@ var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
 - [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
 - [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
 
-[map]: https://github.com/nodef/extra-entries/wiki/map
-[reduce]: https://github.com/nodef/extra-entries/wiki/reduce
-[filter]: https://github.com/nodef/extra-entries/wiki/filter
-[filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
-[reject]: https://github.com/nodef/extra-entries/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
+
+[map]: https://github.com/nodef/extra-ientries/wiki/map
+[reduce]: https://github.com/nodef/extra-ientries/wiki/reduce
+[filter]: https://github.com/nodef/extra-ientries/wiki/filter
+[filterAt]: https://github.com/nodef/extra-ientries/wiki/filterAt
+[reject]: https://github.com/nodef/extra-ientries/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-ientries/wiki/rejectAt

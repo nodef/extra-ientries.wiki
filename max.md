@@ -1,36 +1,29 @@
-Finds largest entry.
-[:package:](https://www.npmjs.com/package/@extra-entries/max)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/max)
-[:vhs:](https://asciinema.org/a/340379)
-[:moon:](https://www.npmjs.com/package/@extra-entries/max.min)
-[:scroll:](https://unpkg.com/@extra-entries/max/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Find largest value.
 
+> Similar: [max], [maxEntry].<br>
 > Similar: [min], [max], [range].
 
 <br>
 
 ```javascript
-entries.max(x, [fc], [fm]);
-// x:  entries
+function max(x, fc, fm)
+// x:  ientries
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", -3], ["d", -4]];
-entries.max(x);
-// [ "b", 2 ]
+ientries.max(x);
+// → 2
 
-entries.max(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ "d", -4 ]
+ientries.max(x, (a, b) => Math.abs(a) - Math.abs(b));
+// → -4
 
-entries.max(x, null, v => Math.abs(v));
-// [ "d", -4 ]
+ientries.max(x, null, v => Math.abs(v));
+// → -4
 ```
 
 <br>
@@ -42,6 +35,8 @@ entries.max(x, null, v => Math.abs(v));
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 - [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)
 
-[min]: https://github.com/nodef/extra-entries/wiki/min
-[max]: https://github.com/nodef/extra-entries/wiki/max
-[range]: https://github.com/nodef/extra-entries/wiki/range
+
+[min]: https://github.com/nodef/extra-ientries/wiki/min
+[max]: https://github.com/nodef/extra-ientries/wiki/max
+[range]: https://github.com/nodef/extra-ientries/wiki/range
+[maxEntry]: https://github.com/nodef/extra-ientries/wiki/maxEntry

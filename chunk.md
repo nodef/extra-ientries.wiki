@@ -1,49 +1,41 @@
-Breaks entries into chunks of given size.
-[:package:](https://www.npmjs.com/package/@extra-entries/chunk)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/chunk)
-[:vhs:](https://asciinema.org/a/340342)
-[:moon:](https://www.npmjs.com/package/@extra-entries/chunk.min)
-[:scroll:](https://unpkg.com/@extra-entries/chunk/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Break ientries into chunks of given size.
 
 <br>
 
 ```javascript
-entries.chunk(x, [n], [s]);
-// x: entries
-// n: chunk size (1)
-// s: chunk step (n)
+function chunk(x, n, s)
+// x: ientries
+// n: chunk size [1]
+// s: chunk step [n]
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [
   ["a", 1], ["b", 2], ["c", 3], ["d", 4],
   ["e", 5], ["f", 6], ["g", 7], ["h", 8]
 ];
-entries.chunk(x, 3).map(x => [...x]);
-// [
-//   [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ] ],
-//   [ [ "d", 4 ], [ "e", 5 ], [ "f", 6 ] ],
-//   [ [ "g", 7 ], [ "h", 8 ] ]
-// ]
+ientries.chunk(x, 3).map(x => [...x]);
+// → [
+// →   [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ] ],
+// →   [ [ "d", 4 ], [ "e", 5 ], [ "f", 6 ] ],
+// →   [ [ "g", 7 ], [ "h", 8 ] ]
+// → ]
 
-entries.chunk(x, 2, 3).map(x => [...x]);
-// [
-//   [ [ "a", 1 ], [ "b", 2 ] ],
-//   [ [ "d", 4 ], [ "e", 5 ] ],
-//   [ [ "g", 7 ], [ "h", 8 ] ]
-// ]
+ientries.chunk(x, 2, 3).map(x => [...x]);
+// → [
+// →   [ [ "a", 1 ], [ "b", 2 ] ],
+// →   [ [ "d", 4 ], [ "e", 5 ] ],
+// →   [ [ "g", 7 ], [ "h", 8 ] ]
+// → ]
 
-entries.chunk(x, 4, 3).map(x => [...x]);
-// [
-//   [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 4 ] ],
-//   [ [ "d", 4 ], [ "e", 5 ], [ "f", 6 ], [ "g", 7 ] ],
-//   [ [ "g", 7 ], [ "h", 8 ] ]
-// ]
+ientries.chunk(x, 4, 3).map(x => [...x]);
+// → [
+// →   [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 4 ] ],
+// →   [ [ "d", 4 ], [ "e", 5 ], [ "f", 6 ], [ "g", 7 ] ],
+// →   [ [ "g", 7 ], [ "h", 8 ] ]
+// → ]
 ```
 
 <br>

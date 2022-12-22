@@ -1,12 +1,4 @@
-Gets value at key.
-[:package:](https://www.npmjs.com/package/@extra-entries/get)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/get)
-[:vhs:](https://asciinema.org/a/340360)
-[:moon:](https://www.npmjs.com/package/@extra-entries/get.min)
-[:scroll:](https://unpkg.com/@extra-entries/get/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Get value at key.
 
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [get], [set], [remove].
@@ -14,20 +6,20 @@ Gets value at key.
 <br>
 
 ```javascript
-entries.get(x, k);
-// x: entries
+function get(x, k)
+// x: ientries
 // k: key
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 2], ["b", 4], ["c", 6], ["d", 8]];
-entries.get(x, "b");
-// 4
+ientries.get(x, "b");
+// → 4
 
-entries.get(x, "d");
-// 8
+ientries.get(x, "d");
+// → 8
 ```
 
 <br>
@@ -40,8 +32,9 @@ entries.get(x, "d");
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[get]: https://github.com/nodef/extra-entries/wiki/get
-[set]: https://github.com/nodef/extra-entries/wiki/set
-[remove]: https://github.com/nodef/extra-entries/wiki/remove
-[getAll]: https://github.com/nodef/extra-entries/wiki/getAll
-[getPath]: https://github.com/nodef/extra-entries/wiki/getPath
+
+[get]: https://github.com/nodef/extra-ientries/wiki/get
+[set]: https://github.com/nodef/extra-ientries/wiki/set
+[remove]: https://github.com/nodef/extra-ientries/wiki/remove
+[getAll]: https://github.com/nodef/extra-ientries/wiki/getAll
+[getPath]: https://github.com/nodef/extra-ientries/wiki/getPath

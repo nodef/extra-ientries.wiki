@@ -1,31 +1,23 @@
-Appends entries from maps, preferring last.
-[:package:](https://www.npmjs.com/package/@extra-entries/concat)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/concat)
-[:vhs:](https://asciinema.org/a/340344)
-[:moon:](https://www.npmjs.com/package/@extra-entries/concat.min)
-[:scroll:](https://unpkg.com/@extra-entries/concat/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Append ientries from all ientries, preferring last.
 
 <br>
 
 ```javascript
-entries.concat(...xs);
-// xs: n entries
+function concat(...xs)
+// xs: all ientries
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2]];
 var y = [["c", 3], ["d", 4]];
-[...entries.concat(x, y)];
-// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 4 ] ]
+[...ientries.concat(x, y)];
+// → [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 4 ] ]
 
 var z = [["d", 40], ["e", 50]];
-[...entries.concat(x, y, z)];
-// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 40 ], [ "e", 50 ] ]
+[...ientries.concat(x, y, z)];
+// → [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 40 ], [ "e", 50 ] ]
 ```
 
 <br>

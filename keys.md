@@ -1,28 +1,20 @@
-Lists all keys.
-[:package:](https://www.npmjs.com/package/@extra-entries/keys)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/keys)
-[:vhs:](https://asciinema.org/a/340376)
-[:moon:](https://www.npmjs.com/package/@extra-entries/keys.min)
-[:scroll:](https://unpkg.com/@extra-entries/keys/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+List all keys.
 
-> Similar: [key], [keys], [isKey].
+> Similar: [randomKey], [keys], [has].
 
 <br>
 
 ```javascript
-entries.keys(x);
-// x: entries
+function keys(x)
+// x: ientries
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", 3]];
-[...entries.keys(x)];
-// [ "a", "b", "c" ]
+[...ientries.keys(x)];
+// → [ "a", "b", "c" ]
 ```
 
 <br>
@@ -33,6 +25,7 @@ var x = [["a", 1], ["b", 2], ["c", 3]];
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 
-[key]: https://github.com/nodef/extra-entries/wiki/key
-[keys]: https://github.com/nodef/extra-entries/wiki/keys
-[isKey]: https://github.com/nodef/extra-entries/wiki/isKey
+
+[randomKey]: https://github.com/nodef/extra-ientries/wiki/randomKey
+[keys]: https://github.com/nodef/extra-ientries/wiki/keys
+[has]: https://github.com/nodef/extra-ientries/wiki/has

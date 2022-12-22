@@ -1,32 +1,24 @@
-Gets entries without given keys.
-[:package:](https://www.npmjs.com/package/@extra-entries/reject-at)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/reject-at)
-[:vhs:](https://asciinema.org/a/340386)
-[:moon:](https://www.npmjs.com/package/@extra-entries/reject-at.min)
-[:scroll:](https://unpkg.com/@extra-entries/reject-at/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Discard ientries with given keys.
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 <br>
 
 ```javascript
-entries.rejectAt(x, ks);
-// x:  entries
+function rejectAt(x, ks)
+// x:  ientries
 // ks: keys
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const ientries = require('extra-ientries');
 
 var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
-[...entries.rejectAt(x, ["a", "c", "e"])];
-// [ [ "b", 2 ], [ "d", 4 ] ]
+[...ientries.rejectAt(x, ["a", "c", "e"])];
+// → [ [ "b", 2 ], [ "d", 4 ] ]
 
-[...entries.rejectAt(x, ["b", "d"])];
-// [ [ "a", 1 ], [ "c", 3 ], [ "e", 5 ] ]
+[...ientries.rejectAt(x, ["b", "d"])];
+// → [ [ "a", 1 ], [ "c", 3 ], [ "e", 5 ] ]
 ```
 
 <br>
@@ -50,9 +42,10 @@ var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
-[map]: https://github.com/nodef/extra-entries/wiki/map
-[reduce]: https://github.com/nodef/extra-entries/wiki/reduce
-[filter]: https://github.com/nodef/extra-entries/wiki/filter
-[filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
-[reject]: https://github.com/nodef/extra-entries/wiki/reject
+
+[rejectAt]: https://github.com/nodef/extra-ientries/wiki/rejectAt
+[map]: https://github.com/nodef/extra-ientries/wiki/map
+[reduce]: https://github.com/nodef/extra-ientries/wiki/reduce
+[filter]: https://github.com/nodef/extra-ientries/wiki/filter
+[filterAt]: https://github.com/nodef/extra-ientries/wiki/filterAt
+[reject]: https://github.com/nodef/extra-ientries/wiki/reject
